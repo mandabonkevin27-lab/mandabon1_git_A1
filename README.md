@@ -27,15 +27,15 @@ Distributed Systems & Microservices
 
 ### EDUCATION
 
-SCHOOL:University of Doña Carmen,Davao City Philippines
+:sparkles:SCHOOL:University of Doña Carmen,Davao City Philippines
 
-Strand: ICT
+:anger:Strand: ICT
 
-Year Level: Grade 12
+:facepunch:Year Level: Grade 12
 
 ## AWARDS
 
-:open_mouthStudent of the Year — Doña Carmen (2024)
+:open_mouth:Student of the Year — Doña Carmen (2024)
 
 Excellence in Software Engineering Award  (2023)
 
