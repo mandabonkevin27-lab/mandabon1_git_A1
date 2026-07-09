@@ -1,4 +1,5 @@
-:wave: HI I'm Kevin Mandabon :kissing_heart:   ![alt text](image.png)
+:wave: HI I'm Kevin Mandabon :kissing_heart:   ![Uploading image.png…]()
+
 ## Principal Software Engineer :dollar:
 :raising_hand: ABOUT ME: 
 
