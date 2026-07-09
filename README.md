@@ -10,6 +10,7 @@ I'm someone who genuinely enjoys solving problems, learning new things, and maki
  ## Principal Software EngineerMicrosoft | January 2020 – Present
 
  ## PROGRAMMING LANGUAGE
+ 
 
 :wrench:Software Architecture & System Design
 
