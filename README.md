@@ -1,5 +1,4 @@
-:wave: HI I'm Kevin Mandabon :kissing_heart: ![Uploading image.png…]()
-
+:wave: HI I'm Kevin Mandabon :kissing_heart:   ![alt text](image.png)
 ## Principal Software Engineer :dollar:
 :raising_hand: ABOUT ME: 
 
@@ -10,48 +9,28 @@ I'm someone who genuinely enjoys solving problems, learning new things, and maki
  ## PROGRAMMING LANGUAGE
 
 :wrench:Software Architecture & System Design
-
 Distributed Systems & Microservices
-
 :microscope:Cloud Platforms (AWS, Azure, Google Cloud)
-
 :open_file_folder:C#, Java, Python, Go, JavaScript, TypeScript
-
 :books:.NET, Spring Boot, Node.js
-
 :diamonds:RESTful APIs & GraphQL
-
 :newspaper:SQL (PostgreSQL, MySQL, SQL Server)
-
 ### EDUCATION
-
 SCHOOL:University of Doña Carmen,Davao City Philippines
-
 Strand: ICT
-
 Year Level: Grade 12
-
 ## AWARDS
-
-Student of the Year — Doña Carmen (2024)
-
+:open_mouthStudent of the Year — Doña Carmen (2024)
 Excellence in Software Engineering Award  (2023)
-
 Technical Leadership Excellence Award  (2022) 
 
 ## INTERESTS
  🔐 Cybersecurity
- 
-  Aballe,Sanjuan,Zech:
-  
+ :couplekiss: Aballe,Sanjuan,Zech:nail_care:
  🕹️ Playing Video Games
- 
  
  ## Contact Information
  📧 Email:mandabonkevin27@gmail.com
- 
  :boom:GitHub:Kev.git_Mandabon
- 
  :revolving_hearts:Instagram:kevnisan
- 
  :blue_heart:Facebook:Kevin Mandabon
