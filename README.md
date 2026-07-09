@@ -6,8 +6,11 @@
 :raising_hand: ABOUT ME: 
 
 I'm someone who genuinely enjoys solving problems, learning new things, and making life easier through technology. I stay calm under pressure, work well with different kinds of people, and believe that every challenge is an opportunity to improve. I like writing clean code, sharing what I know, and helping teammates succeed. Outside of work, you'll usually find me searching for a better solution, learning something new, or convincing myself that the bug will magically disappear after a restart (sometimes it actually does). I believe a positive attitude, curiosity, and a good sense of humor are just as important as technical skills.
+ 
  ## EXPERIENCE
+
  ## Principal Software EngineerMicrosoft | January 2020 – Present
+
 
  ## PROGRAMMING LANGUAGE
  
